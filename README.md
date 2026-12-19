@@ -29,7 +29,7 @@ Pour mettre à jour, relancez simplement le nouvel installateur. Pour désinstal
 |---|---|
 | **Analyser** | Mesure chaque pièce et la classe en panneau, panneau usiné ou autre. Propose un rôle selon la position et l'orientation (axe vertical Z ou Y, détecté automatiquement). Signale les contraintes à valeur fixe, les pièces importées et les panneaux sans matériau. Ne modifie rien. |
 | **Vérifier** | La fenêtre **Détail** permet de corriger les rôles et les matériaux, de décocher des pièces et d'exporter en CSV. |
-| **Préparer** | Écrit `LONGUEUR`, `LARGEUR` et `EPAISSEUR` liées aux cotes de la pièce (format SWOOD `"D1@Esquisse1@piece.SLDPRT"`) et la `Description`. Pose un matériau de la base « SWood » selon l'épaisseur. Peut aussi ranger l'arbre en dossiers par rôle. |
+| **Préparer** | Écrit `LONGUEUR`, `LARGEUR` et `EPAISSEUR` liées aux cotes de la pièce (format SWOOD `"D1@Esquisse1@piece.SLDPRT"`) et la `Description`. Pose un matériau de la base « SWood » selon l'épaisseur. Peut aussi ranger l'arbre en dossiers par rôle. Option **Créer les cotes pilotes manquantes** : pour les panneaux faits « en contexte » (esquisse rectangulaire sans cote), pose deux cotes d'esquisse et une profondeur d'extrusion borgne ; ces panneaux ne suivent alors plus les autres pièces. |
 | **Retirer** | **Retirer les propriétés** enlève uniquement ce que SolidWood a écrit. |
 
 Les attributs propres à SWOOD (matériau `EFI_MA`, chants `EFI_CH`) restent à poser dans SWOOD. Les pièces déjà SWOOD ne sont jamais modifiées.

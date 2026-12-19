@@ -1,5 +1,5 @@
 CONTRAT DE LICENCE D'UTILISATION — SOLIDWOOD
-Version 1.1 du 19 décembre 2026
+Version 1.2 du 19 décembre 2026
 
 Copyright © 2026 LENDOMER Gabriel. Tous droits réservés.
 
@@ -46,6 +46,7 @@ SolidWorks est une marque de Dassault Systèmes. SWOOD est une marque d'EFICAD. 
 Le Logiciel lit vos assemblages. Uniquement quand vous le demandez, il peut modifier vos pièces et assemblages :
   - propriétés personnalisées LONGUEUR, LARGEUR, EPAISSEUR, Description et SOLIDWOOD (cette dernière liste ce que le Logiciel a écrit, pour pouvoir le retirer) ;
   - matériau des pièces ;
+  - avec l'option « cotes pilotes » : cotes d'esquisse et profondeur d'extrusion des panneaux qui n'en ont pas ; les relations de ces esquisses vers d'autres pièces sont alors retirées, et ces panneaux ne suivent plus les autres pièces ;
   - dossiers dans l'arbre de création et références de composant.
 Les modifications ne sont enregistrées dans vos fichiers que si vous les enregistrez vous-même. Faites une sauvegarde avant d'appliquer une préparation.
 
@@ -95,7 +96,7 @@ Without prior written permission, you may not:
   - decompile, disassemble or reverse-engineer it, except as permitted by law;
   - remove its copyright notices.
 
-SolidWood only changes your files when you ask it to (custom properties LONGUEUR, LARGEUR, EPAISSEUR, Description and SOLIDWOOD, materials, feature tree folders, component references). It sends no data off your computer. The reports and file changes it produces belong to you.
+SolidWood only changes your files when you ask it to (custom properties LONGUEUR, LARGEUR, EPAISSEUR, Description and SOLIDWOOD, materials, feature tree folders, component references, and, with the driving dimensions option, sketch dimensions and extrusion depths, removing the sketch's links to other parts). It sends no data off your computer. The reports and file changes it produces belong to you.
 
 SolidWorks is a trademark of Dassault Systèmes. SWOOD is a trademark of EFICAD. SolidWood is not affiliated with, approved or endorsed by them.
 
