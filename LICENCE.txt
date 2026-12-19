@@ -1,5 +1,5 @@
 CONTRAT DE LICENCE D'UTILISATION — SOLIDWOOD
-Version 1.0 du 19 décembre 2026
+Version 1.1 du 19 décembre 2026
 
 Copyright © 2026 LENDOMER Gabriel. Tous droits réservés.
 
@@ -18,7 +18,9 @@ Le Logiciel est une œuvre protégée par le droit d'auteur (Code de la proprié
 
 3. DROITS ACCORDÉS
 
-LENDOMER Gabriel vous accorde un droit personnel, non exclusif et non transférable d'installer et d'utiliser le Logiciel avec SolidWorks. Ce droit vaut pour les postes sur lesquels il vous a remis le Logiciel ou en a autorisé l'utilisation.
+LENDOMER Gabriel vous accorde gratuitement un droit non exclusif et non transférable d'installer et d'utiliser le Logiciel avec SolidWorks, pour un usage personnel ou professionnel, sur autant de postes que vous le souhaitez.
+
+Ce droit vaut pour le Logiciel obtenu depuis sa page officielle (https://github.com/gabriel-0111/SolidWood) ou remis directement par LENDOMER Gabriel. Vous pouvez librement partager le lien vers cette page.
 
 Tout droit qui n'est pas expressément accordé par ce contrat est réservé.
 
@@ -26,8 +28,8 @@ Tout droit qui n'est pas expressément accordé par ce contrat est réservé.
 4. INTERDICTIONS
 
 Sauf autorisation écrite préalable de LENDOMER Gabriel, il est interdit :
-  a) de copier le Logiciel, hormis une copie de sauvegarde ;
-  b) de le distribuer, le prêter, le louer, le vendre, le publier ou le mettre en ligne, gratuitement ou non ;
+  a) de copier le Logiciel, hormis pour l'installer sur vos postes et en garder une copie de sauvegarde ;
+  b) de le distribuer, le prêter, le louer, le vendre, le publier ou le mettre en ligne ailleurs que sur sa page officielle, gratuitement ou non ;
   c) de le modifier, le traduire, l'adapter ou d'en créer des œuvres dérivées ;
   d) de le décompiler, le désassembler ou d'en faire de l'ingénierie inverse, sauf dans les limites strictement permises par la loi (article L122-6-1 du Code de la propriété intellectuelle) ;
   e) de supprimer ou de modifier les mentions de droit d'auteur, le nom « SolidWood » ou le logo ;
@@ -41,7 +43,15 @@ SolidWorks est une marque de Dassault Systèmes. SWOOD est une marque d'EFICAD. 
 
 6. DONNÉES ET FICHIERS PRODUITS
 
-Le Logiciel lit vos assemblages et peut y écrire des propriétés personnalisées (préfixe « Panneau_ »), des dossiers et des références de composant, uniquement quand vous le demandez. Les rapports CSV et les modifications apportées à vos fichiers vous appartiennent : vous pouvez les utiliser librement.
+Le Logiciel lit vos assemblages. Uniquement quand vous le demandez, il peut modifier vos pièces et assemblages :
+  - propriétés personnalisées LONGUEUR, LARGEUR, EPAISSEUR, Description et SOLIDWOOD (cette dernière liste ce que le Logiciel a écrit, pour pouvoir le retirer) ;
+  - matériau des pièces ;
+  - dossiers dans l'arbre de création et références de composant.
+Les modifications ne sont enregistrées dans vos fichiers que si vous les enregistrez vous-même. Faites une sauvegarde avant d'appliquer une préparation.
+
+Le Logiciel conserve ses réglages (thème, langue, axe vertical) dans le registre de Windows, sur votre poste.
+
+Les rapports CSV et les modifications apportées à vos fichiers vous appartiennent : vous pouvez les utiliser librement.
 
 Le Logiciel ne transmet aucune donnée hors de votre poste.
 
@@ -76,16 +86,16 @@ END-USER LICENSE AGREEMENT — SOLIDWOOD (summary; the French version prevails)
 
 Copyright © 2026 LENDOMER Gabriel. All rights reserved.
 
-SolidWood is licensed, not sold. You may install and use it with SolidWorks on the computers for which LENDOMER Gabriel provided it or authorized its use.
+SolidWood is licensed, not sold. You may install and use it free of charge with SolidWorks, for personal or professional use, on as many computers as you like, when you obtain it from its official page (https://github.com/gabriel-0111/SolidWood) or directly from LENDOMER Gabriel. You may freely share the link to that page.
 
 Without prior written permission, you may not:
-  - copy it, except for one backup copy;
-  - distribute, lend, rent, sell or publish it;
+  - copy it, except to install it on your computers and keep one backup copy;
+  - distribute, lend, rent, sell or publish it anywhere other than its official page;
   - modify or translate it;
   - decompile, disassemble or reverse-engineer it, except as permitted by law;
   - remove its copyright notices.
 
-SolidWood only writes to your files when you ask it to. It sends no data off your computer. The reports and file changes it produces belong to you.
+SolidWood only changes your files when you ask it to (custom properties LONGUEUR, LARGEUR, EPAISSEUR, Description and SOLIDWOOD, materials, feature tree folders, component references). It sends no data off your computer. The reports and file changes it produces belong to you.
 
 SolidWorks is a trademark of Dassault Systèmes. SWOOD is a trademark of EFICAD. SolidWood is not affiliated with, approved or endorsed by them.
 
