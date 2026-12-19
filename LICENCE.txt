@@ -1,0 +1,94 @@
+CONTRAT DE LICENCE D'UTILISATION — SOLIDWOOD
+Version 1.0 du 19 décembre 2026
+
+Copyright © 2026 LENDOMER Gabriel. Tous droits réservés.
+
+En installant, en copiant ou en utilisant SolidWood, vous acceptez les termes du présent contrat. Si vous ne les acceptez pas, n'installez pas et n'utilisez pas SolidWood.
+
+
+1. OBJET
+
+« Le Logiciel » désigne l'add-in SolidWood pour SolidWorks, son installateur, sa documentation, son logo, ses icônes et tous les fichiers qui les accompagnent, dans toutes leurs versions.
+
+
+2. PROPRIÉTÉ
+
+Le Logiciel est une œuvre protégée par le droit d'auteur (Code de la propriété intellectuelle, notamment les articles L111-1 et L122-6) et par les conventions internationales. Il est concédé sous licence, il n'est pas vendu. LENDOMER Gabriel reste le seul titulaire de tous les droits sur le Logiciel.
+
+
+3. DROITS ACCORDÉS
+
+LENDOMER Gabriel vous accorde un droit personnel, non exclusif et non transférable d'installer et d'utiliser le Logiciel avec SolidWorks. Ce droit vaut pour les postes sur lesquels il vous a remis le Logiciel ou en a autorisé l'utilisation.
+
+Tout droit qui n'est pas expressément accordé par ce contrat est réservé.
+
+
+4. INTERDICTIONS
+
+Sauf autorisation écrite préalable de LENDOMER Gabriel, il est interdit :
+  a) de copier le Logiciel, hormis une copie de sauvegarde ;
+  b) de le distribuer, le prêter, le louer, le vendre, le publier ou le mettre en ligne, gratuitement ou non ;
+  c) de le modifier, le traduire, l'adapter ou d'en créer des œuvres dérivées ;
+  d) de le décompiler, le désassembler ou d'en faire de l'ingénierie inverse, sauf dans les limites strictement permises par la loi (article L122-6-1 du Code de la propriété intellectuelle) ;
+  e) de supprimer ou de modifier les mentions de droit d'auteur, le nom « SolidWood » ou le logo ;
+  f) d'utiliser le nom « SolidWood » ou le logo pour un autre produit.
+
+
+5. MARQUES DE TIERS
+
+SolidWorks est une marque de Dassault Systèmes. SWOOD est une marque d'EFICAD. SolidWood est un logiciel indépendant : il n'est ni affilié à ces sociétés, ni approuvé ou soutenu par elles.
+
+
+6. DONNÉES ET FICHIERS PRODUITS
+
+Le Logiciel lit vos assemblages et peut y écrire des propriétés personnalisées (préfixe « Panneau_ »), des dossiers et des références de composant, uniquement quand vous le demandez. Les rapports CSV et les modifications apportées à vos fichiers vous appartiennent : vous pouvez les utiliser librement.
+
+Le Logiciel ne transmet aucune donnée hors de votre poste.
+
+
+7. ABSENCE DE GARANTIE
+
+Le Logiciel est fourni « en l'état », sans garantie d'aucune sorte. En particulier, il n'est pas garanti que la détection des panneaux, les dimensions mesurées ou les rôles proposés soient exacts, ni que le Logiciel convienne à un usage particulier.
+
+Vérifiez toujours les résultats, les nomenclatures et les programmes d'usinage avant de fabriquer ou de lancer une machine. Faites une sauvegarde de vos fichiers avant d'appliquer une préparation. La personne qui lance la fabrication reste responsable des réglages, des outils et de la sécurité.
+
+
+8. LIMITATION DE RESPONSABILITÉ
+
+Dans les limites permises par la loi, LENDOMER Gabriel ne pourra pas être tenu responsable des dommages directs ou indirects liés à l'utilisation du Logiciel ou à l'impossibilité de l'utiliser. Cela comprend notamment les pièces ou la matière perdues, les dégâts sur une machine ou un outil, la perte ou l'altération de données et les pertes d'exploitation.
+
+
+9. DURÉE ET RÉSILIATION
+
+Ce contrat s'applique tant que vous utilisez le Logiciel. Il est résilié automatiquement si vous n'en respectez pas les termes. Dans ce cas, vous devez désinstaller le Logiciel et en supprimer toutes les copies.
+
+
+10. DROIT APPLICABLE
+
+Ce contrat est soumis au droit français. Tout litige sera porté devant les tribunaux français compétents.
+
+Pour toute demande d'autorisation : LENDOMER Gabriel.
+
+
+
+------------------------------------------------------------------------
+END-USER LICENSE AGREEMENT — SOLIDWOOD (summary; the French version prevails)
+
+Copyright © 2026 LENDOMER Gabriel. All rights reserved.
+
+SolidWood is licensed, not sold. You may install and use it with SolidWorks on the computers for which LENDOMER Gabriel provided it or authorized its use.
+
+Without prior written permission, you may not:
+  - copy it, except for one backup copy;
+  - distribute, lend, rent, sell or publish it;
+  - modify or translate it;
+  - decompile, disassemble or reverse-engineer it, except as permitted by law;
+  - remove its copyright notices.
+
+SolidWood only writes to your files when you ask it to. It sends no data off your computer. The reports and file changes it produces belong to you.
+
+SolidWorks is a trademark of Dassault Systèmes. SWOOD is a trademark of EFICAD. SolidWood is not affiliated with, approved or endorsed by them.
+
+The software is provided "as is", without warranty. Always check its results before manufacturing. To the extent permitted by law, the author is not liable for any damage resulting from its use.
+
+This agreement ends automatically if you breach it. It is governed by French law.
